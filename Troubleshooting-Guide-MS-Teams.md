@@ -60,7 +60,7 @@ You may be experiencing a connection issue if:
     - Restart your router.
     - Connect to another network if possible.
 
-> 💡 Tip: Use a wired connection for better stability during calls.
+> Tip: Use a wired connection for better stability during calls.
 
 ---
 
