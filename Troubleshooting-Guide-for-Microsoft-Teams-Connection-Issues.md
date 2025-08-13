@@ -111,5 +111,5 @@ If issues persist after following all steps:
 
 ---
 **Author:** Suhas Kadhane
-**Created:** 2025  
-**Version:** 1.0
+**Last Updated:** August, 2025  
+**Version:** 1.3
