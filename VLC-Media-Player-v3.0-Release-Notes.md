@@ -1,4 +1,4 @@
-# VLC Media Player v3.0 — Release Notes
+# VLC Media Player v3.0 - Release Notes
 
 **Last Updated:** August 2025  
 **Author:** Suhas Kadhane  
