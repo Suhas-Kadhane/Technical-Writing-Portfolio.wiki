@@ -6,7 +6,9 @@ We have all been there. You open a help guide, start reading, and somehow end up
 
 Clear documentation is not just about writing well. It is about helping users get things done quickly without overwhelming them. In this beginner-friendly guide, I will walk you through the essentials of writing software documentation that is easy to understand, simple to follow, and actually useful.
 
-![Main Image](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/Software%20Documentation%20Article/1-main-image.jpg)
+<p align="center">
+<img src="https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/Software%20Documentation%20Article/1-main-image.jpg" alt="Main Image" width="850" height="800" />
+</p>
 
 > <p style="text-align: center;">When documentation makes things worse instead of better</p>
 
@@ -22,7 +24,9 @@ Clear, concise documentation:
 - Improves product adoption and retention
 - Builds trust in your product
 
-![Clarity Infographic](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/Software%20Documentation%20Article/2-clarity-infographic.jpg)
+<p align="center">
+<img src="https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/Software%20Documentation%20Article/2-clarity-infographic.jpg" alt="Clarity Infographic" width="750### " height="550" />
+</p>
 
 > <p style="text-align: center;">Unclear documentation leads to frustrated users, more support tickets, and lower adoption</p>
 
@@ -39,7 +43,9 @@ For example:
 
 Creating audience personas before you start writing helps you choose the right tone, detail level, and format.
 
-![Audience Personas](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/Software%20Documentation%20Article/3-audience-personas.jpg)
+<p align="center">
+<img src="https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/Software%20Documentation%20Article/3-audience-personas.jpg" alt="Audience Personas" width="750" height="550" />
+</p>
   
 > <p style="text-align: center;">Two users, two needs: understanding your audience is key</p>
 ---
@@ -54,7 +60,9 @@ Follow these principles to keep your documentation readable and useful:
 - **Use active voice** – “Click Save” is better than “The Save button should be clicked.”
 - **Show, do not just tell** – Add screenshots, diagrams, or GIFs to illustrate steps.
 
-![Before and After](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/Software%20Documentation%20Article/4-before-and-after.png) 
+<p align="center">
+<img src="https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/Software%20Documentation%20Article/4-before-and-after.png" alt="Before and After" width="800" height="700" />
+</p>
 
 > <p style="text-align: center;">Transforming complex instructions into clear, actionable steps</p>
 ---
@@ -68,7 +76,9 @@ You do not need expensive software to create high-quality documentation. Here ar
 - Grammarly or Hemingway for readability checks
 - Snagit, Greenshot, or built-in OS tools for screenshots
 
-![Documentation Tools Graphic](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/Software%20Documentation%20Article/5-documentation-tools-graphic.png) 
+<p align="center">
+<img src="https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/Software%20Documentation%20Article/5-documentation-tools-graphic.png" alt="Before and After" width="800" height="700" />
+</p> 
  
 > <p style="text-align: center;">Essential tools every technical writer can use</p>
 ---
