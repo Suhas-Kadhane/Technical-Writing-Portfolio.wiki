@@ -3,10 +3,14 @@
 This guide will walk you through the process of regaining access to your online account if you have forgotten your password. By following these steps, you can securely reset your password and log back into your account.
 
 # Before You Begin
+To successfully reset your password, these are the prerequisites you'll need.
+
 - __Access to your email or phone:__ You will need access to the email address or phone number associated with your account to verify your identity.
 - __A stable internet connection:__ Ensure you have a reliable connection to complete the process without interruption.
 
-____Note:___ The images used in this guide are from a sample WordPress account and may differ slightly from what you see on your screen._
+____Note:___ The images used in this guide are from a sample __WordPress__ account and may differ slightly from what you see on your screen._
+
+***
 
 # The Process: Step-by-Step
 
