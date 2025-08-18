@@ -24,20 +24,24 @@ ____Note:___ The images used in this guide are from a sample WordPress account a
 
 4. __Check for a Verification Email or Text Message:__ An email or text message containing a password reset link or a verification code will be sent to the contact information you provided. Check your spam or junk folder if you don't see the email in your primary inbox.
 
+![Password Reset Email Screen](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-4.png)
 
 5. __Follow the Instructions:__
 
 - If you received a __link,__ click on it to be taken directly to the password creation page.
 - If you received a __code,__ copy and paste the code into the designated field on the website.
 
-![Reset Password Screen](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-5.png)
+![Instructions Screen](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-9.png)
 
 6. __Create a New Password:__ You will now be able to set a new password. For your security, create a strong and unique password that you haven't used before. Follow any on-screen password requirements (e.g., minimum length, special characters, a mix of upper and lowercase letters).
 
 ![New Password Screen](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-5.png)
 
 7. __Confirm and Log In:__ Enter your new password again to confirm it. Once confirmed, you'll see a success message. You can now use your new password to log in to your account.
+
 ![Password Reset Success Screen](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-6.png)
+
+![Success Screen](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-7.png)
 
 # Troubleshooting Common Issues
 - __I didn't receive the email:__
