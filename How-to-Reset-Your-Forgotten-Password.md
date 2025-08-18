@@ -16,36 +16,50 @@ ____Note:___ The images used in this guide are from a sample __WordPress__ accou
 
 1. __Go to the Login Page:__ Navigate to the login page for Your Online Service.
 
-![Login Screen](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-1.png)
+<p align="center">
+<img src="https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-1.png" alt="Login Screen" width="800" height="550" />
+</p>
 
 2. __Click on the 'Forgot Password?' Link:__ Look for a link on the login screen that says "Forgot Password?" or "Reset Password?" or "Lost Your Password?" and click it.
 
-![Forgot Password Screen](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-2.png)
+<p align="center">
+<img src="https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-2.png" alt="Forgot Password Screen" width="800" height="550">
 
 3. __Enter Your Account Details:__ You will be prompted to enter the email address, username, or phone number associated with your account. Type in the correct information and click 'Continue' or 'Submit' or 'Reset My Password'.
 
-![Reset My Password Screen](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-3.png)
+<p align="center">
+<img src="https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-3.png" alt="Reset My Password Screen" width="800" height="550">
 
 4. __Check for a Verification Email or Text Message:__ An email or text message containing a password reset link or a verification code will be sent to the contact information you provided. Check your spam or junk folder if you don't see the email in your primary inbox.
 
-![Password Reset Email Screen](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-4.png)
+<p align="center">
+<img src="https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-4.png" alt="Login Screen" width="1100" height="550" />
+</p>
 
 5. __Follow the Instructions:__
 
 - If you received a __link,__ click on it to be taken directly to the password creation page.
 - If you received a __code,__ copy and paste the code into the designated field on the website.
 
-![Instructions Screen](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-9.png)
+<p align="center">
+<img src="https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-9.png" alt="Login Screen" width="800" height="650" />
+</p>
 
 6. __Create a New Password:__ You will now be able to set a new password. For your security, create a strong and unique password that you haven't used before. Follow any on-screen password requirements (e.g., minimum length, special characters, a mix of upper and lowercase letters).
 
-![New Password Screen](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-5.png)
+<p align="center">
+<img src="https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-5.png" alt="Login Screen" width="800" height="550" />
+</p>
 
 7. __Confirm and Log In:__ Enter your new password again to confirm it. Once confirmed, you'll see a success message. You can now use your new password to log in to your account.
 
-![Password Reset Success Screen](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-6.png)
+<p align="center">
+<img src="https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-6.png" alt="Reset Password Screen" width="700" height="450" />
+</p>
 
-![Success Screen](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-7.png)
+<p align="center">
+<img src="https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/blob/main/images/forgot%20your%20password/forgot-password-image-7.png" alt="Success Screen" width="700" height="450" />
+</p>
 
 # Troubleshooting Common Issues
 - __I didn't receive the email:__
