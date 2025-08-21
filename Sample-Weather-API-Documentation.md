@@ -22,9 +22,9 @@ This documentation provides details on the available endpoints, authentication m
 All API requests require an **API Key**.
 Include your API key as a query parameter:
 
-?apikey=YOUR_API_KEY
+`?apikey=YOUR_API_KEY`
 
-Example request:
+Example Request:
 https://api.sampleweather.com/current?city=London&apikey=12345
 
 ## Other Authentication Methods
