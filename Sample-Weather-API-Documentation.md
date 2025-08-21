@@ -77,8 +77,70 @@ Fetches the 5-day weather forecast for a given city.
 | units     | string | No       | `metric` or `imperial`      |
 | apikey    | string | Yes      | Your API key                |
 
-**Example Request**
+**Example Request:**
 
 GET https://api.sampleweather.com/forecast?city=London&units=metric&apikey=12345
 
-**Sample Response**
+**Sample Response:**
+```json
+
+{
+  "city": "London",
+  "forecast": [
+    { "day": "Monday", "temperature": 19, "description": "Sunny" },
+    { "day": "Tuesday", "temperature": 21, "description": "Cloudy" },
+    { "day": "Wednesday", "temperature": 17, "description": "Rain showers" },
+    { "day": "Thursday", "temperature": 18, "description": "Sunny" },
+    { "day": "Friday", "temperature": 20, "description": "Partly cloudy" }
+  ],
+  "units": "metric"
+}
+
+```
+
+### 3. Get Historical Weather
+
+**Endpoint**
+GET /historical
+
+**Description**
+
+Returns past weather data for a specific date and city.
+
+**Parameters:**
+
+| Parameter | Type   | Required | Description                 |
+|-----------|--------|----------|-----------------------------|
+| city      | string | Yes      | Name of the city            |
+| date      | string | Yes      | Date in YYYY-MM-DD format   |
+| units     | string | No       | `metric` or `imperial`      |
+| apikey    | string | Yes      | Your API key                |
+
+**Example Request:**
+
+GET https://api.sampleweather.com/historical?city=London&date=2023-08-15&apikey=12345
+
+**Sample Response:**
+``` json
+{
+ "city": "London",
+ "date": "2025-08-11",
+ "temperature": 22,
+ "units": "metric",
+ "description": "Sunny",
+ "humidity": 55
+}
+
+```
+# Error Codes
+
+| Status Code | Meaning                                   |
+|------------|-------------------------------------------|
+| 200        | Success                                   |
+| 400        | Bad request (missing or invalid params)  |
+| 401        | Unauthorized (invalid API key)           |
+| 404        | City not found                            |
+| 500        | Internal server error                     |
+
+---
+
