@@ -136,3 +136,5 @@ GET https://api.sampleweather.com/historical?city=London&date=2023-08-15&apikey=
 
 ---
 
+**Author:** Suhas Kadhane  
+**Last Updated:** August 2025
