@@ -32,7 +32,6 @@ https://api.sampleweather.com/current?city=London&apikey=12345
 ### 1. Get Current Weather
 
 **Endpoint:** 
- 
 GET /current
 
 **Description:**  
@@ -63,14 +62,12 @@ GET https://api.sampleweather.com/current?city=London&units=metric&apikey=12345
 ### 2. Get 5-Day Forecast
 
 **Endpoint**
-
 GET /forecast
 
 **Description:**  
 Fetches the 5-day weather forecast for a given city.
 
 **Parameters:**
-
 | Parameter | Type   | Required | Description                 |
 |-----------|--------|----------|-----------------------------|
 | city      | string | Yes      | Name of the city            |
@@ -78,7 +75,6 @@ Fetches the 5-day weather forecast for a given city.
 | apikey    | string | Yes      | Your API key                |
 
 **Example Request:**
-
 GET https://api.sampleweather.com/forecast?city=London&units=metric&apikey=12345
 
 **Sample Response:**
@@ -104,11 +100,9 @@ GET https://api.sampleweather.com/forecast?city=London&units=metric&apikey=12345
 GET /historical
 
 **Description**
-
 Returns past weather data for a specific date and city.
 
 **Parameters:**
-
 | Parameter | Type   | Required | Description                 |
 |-----------|--------|----------|-----------------------------|
 | city      | string | Yes      | Name of the city            |
@@ -117,7 +111,6 @@ Returns past weather data for a specific date and city.
 | apikey    | string | Yes      | Your API key                |
 
 **Example Request:**
-
 GET https://api.sampleweather.com/historical?city=London&date=2023-08-15&apikey=12345
 
 **Sample Response:**
@@ -133,7 +126,6 @@ GET https://api.sampleweather.com/historical?city=London&date=2023-08-15&apikey=
 
 ```
 # Error Codes
-
 | Status Code | Meaning                                   |
 |------------|-------------------------------------------|
 | 200        | Success                                   |
