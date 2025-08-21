@@ -8,12 +8,14 @@ This documentation provides details on the available endpoints, authentication m
 
 1. [Authentication](#authentication)
    - [Other Authentication Methods](#other-authentication-methods)
-2. [How to Make Your First API Call](#how-to-make-your-first-api-call)
+2. [Making Your First API Call](#making-your-first-api-call)
 3. [Endpoints](#endpoints)
    - [1. Get Current Weather](#1-get-current-weather)
    - [2. Get 5-Day Forecast](#2-get-5-day-forecast)
    - [3. Get Historical Weather](#3-get-historical-weather)
 4. [Common Errors & Troubleshooting](#common-errors-&-troubleshooting)
+5. [Tips for Writing Professional API Documentation](#tips-for-writing-professional-api-documentation)
+6. [Conclusion](#conclusion)
 
 ---
 
@@ -195,6 +197,24 @@ This section lists common issues you might encounter while using the API.
 | 401        | Unauthorized (invalid API key)           |
 | 404        | City not found                            |
 | 500        | Internal server error                     |
+
+---
+# Tips for Writing Professional API Documentation
+
+- Use clear __headings__ and __subheadings__ for each endpoint.
+- Include __tables__ for parameters and error codes.
+- Use __code blocks__ for sample requests and responses.
+- Keep descriptions __concise__ and __beginner-friendly__.
+- Ensure __consistency__ across all endpoints.
+
+---
+
+# Conclusion
+This guide demonstrates how to create well-structured API documentation for a __Sample Weather API__. Properly documented APIs:
+
+- Improve developer adoption
+- Reduce support queries
+- Showcase your technical writing, SaaS knowledge, and API expertise
 
 ---
 
