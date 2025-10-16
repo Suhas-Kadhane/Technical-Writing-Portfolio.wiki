@@ -20,16 +20,20 @@ In this beginner-friendly, step-by-step guide, I'll walk you through how I docum
 6. [Tips for Writing Professional API Documentation](#tips-for-writing-professional-api-documentation)
 7. [Conclusion](#conclusion)
 
-
 ***
 
+<a name="introduction"></a>
 ## 1. Introduction
 
 Are you a developer, product manager, or aspiring technical writer looking to understand how to document APIs clearly and professionally? In this article, I break down a Sample Weather API step by step, showing best practices in API documentation, technical writing, and SaaS knowledge sharing. Whether you're creating docs for your team or building a portfolio to showcase your skills, this guide will help you craft user-friendly, recruiter-ready documentation.
 
 Clear and structured API documentation is essential for developers to understand and integrate with any software service. In this article, I demonstrate how to document a Sample Weather API, showcasing technical writing best practices, including headings, tables, code blocks, and clear explanations. This guide is beginner-friendly and illustrates how SaaS documentation can improve adoption and reduce support overhead.
 
+***
+
+<a name="authentication"></a>
 ## 2. Authentication
+
 All API requests require an API key to ensure secure access. Include the API key as a query parameter:
 
 `?apikey=YOUR_API_KEY`
@@ -38,6 +42,7 @@ __Example Request:__
 
 `https://api.sampleweather.com/current?city=London&units=metric&apikey=12345`
 
+<a name="other authentication methods"></a>
 ## Other Authentication Methods:
 
 While this API uses a simple key, other APIs often use different standards. Examples include:
@@ -47,6 +52,9 @@ While this API uses a simple key, other APIs often use different standards. Exam
 
 Always check the API's documentation to confirm which method is supported.
 
+***
+
+<a name="making your first api call"></a>
 ## 3. Making Your First API Call
 
 You can use either:
@@ -88,9 +96,14 @@ Sample Response JSON:
 
 ```
 
+***
+
+<a name="endpoints"></a>
 ## 4. Endpoints
 The Sample Weather API provides three key endpoints: Current Weather, 5-Day Forecast, and Historical Weather.
 
+
+<a name="get current weather"></a>
 ### 4.1. Get Current Weather
 
 __Endpoint:__ `GET /current`
@@ -120,6 +133,7 @@ __Sample Response:__
 }
 ```
 
+<a name="get 5-day forecast"></a>
 ### 4.2. Get 5-Day Forecast
 
 __Endpoint:__ `GET /forecast`
@@ -152,6 +166,7 @@ __Sample Response:__
 }
 ```
 
+<a name="get historical weather"></a>
 ### 4.3. Get Historical Weather
 
 __Endpoint:__ `GET /historical`
@@ -181,6 +196,10 @@ __Sample Response:__
   "humidity": 55
 }
 ```
+
+***
+
+<a name="common errors & troubleshooting"></a>
 # 5. Common Errors & Troubleshooting
 
 Even simple APIs can return errors. Here's what to watch for:
@@ -190,13 +209,28 @@ Even simple APIs can return errors. Here's what to watch for:
 
 Error Codes Table:
 
+| Status Code | Meaning |
+|-----------|------|
+| 200 | Success |
+| 400 | Bad request (missing or invalid parameters) |
+| 401 | Unauthorized (invalid API key) |
+| 404 | City not found |
+| 500 | Internal server error |
+
+***
+
+<a name="tips for writing professional api documentation"></a>
 # 6. Tips for Writing Professional API Documentation
+
 * Use clear headings and subheadings for each endpoint.
 * Include tables for parameters and error codes.
 * Use code blocks for sample requests and responses.
 * Keep descriptions concise and beginner-friendly.
 * Ensure consistency across all endpoints.
 
+***
+
+<a name="conclusion"></a>
 # 7. Conclusion
 This guide demonstrates how to create well-structured API documentation for a Sample Weather API. Properly documented APIs:
 
