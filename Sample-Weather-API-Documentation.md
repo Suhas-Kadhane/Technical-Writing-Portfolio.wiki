@@ -1,22 +1,25 @@
-# How to Document a Sample Weather API -Beginner-Friendly Guide
+# How to Document a Sample Weather API - Beginner-Friendly Guide
 
 When starting a new project, integrating a powerful API can sometimes feel overwhelming, especially if the documentation is unclear or hard to follow. As someone learning the ropes of technical writing, I have realized how much a clear, organized guide can help developers save time and avoid confusion.
+
 In this beginner-friendly, step-by-step guide, I'll walk you through how I documented a Sample Weather API. My goal is to share a structured approach that makes APIs easier to understand, while also practicing and improving my own technical writing and API documentation skills.
 
 ***
 
 # Table of Contents
 
-1. [Authentication](#authentication)
+1. [Introduction](#introduction)
+2. [Authentication](#authentication)
     - [Other Authentication Methods](#other-authentication-methods)
-2. [Making Your First API Call](#making-your-first-api-call)
-3. [Endpoints](#endpoints)
+3. [Making Your First API Call](#making-your-first-api-call)
+4. [Endpoints](#endpoints)
     - [1. Get Current Weather](#1-get-current-weather)
     - [2. Get 5-Day Forecast](#2-get-5-day-forecast)
     - [3. Get Historical Weather](#3-get-historical-weather)
-4. [Common Errors & Troubleshooting](#common-errors--troubleshooting)
-5. [Tips for Writing Professional API Documentation](#tips-for-writing-professional-api-documentation)
-6. [Conclusion](#conclusion)
+5. [Common Errors & Troubleshooting](#common-errors--troubleshooting)
+6. [Tips for Writing Professional API Documentation](#tips-for-writing-professional-api-documentation)
+7. [Conclusion](#conclusion)
+
 
 ***
 
