@@ -17,8 +17,6 @@ In this beginner-friendly, step-by-step guide, I'll walk you through how I docum
 4. [Common Errors & Troubleshooting](#common-errors--troubleshooting)
 5. [Tips for Writing Professional API Documentation](#tips-for-writing-professional-api-documentation)
 6. [Conclusion](#conclusion)
-7. [Author & Last Updated](#author--last-updated)
-
 
 ***
 
@@ -90,11 +88,12 @@ Sample Response JSON:
 ## 4. Endpoints
 The Sample Weather API provides three key endpoints: Current Weather, 5-Day Forecast, and Historical Weather.
 
-4.1. Get Current Weather
-__Endpoint:_ `GET /current`
+### 4.1. Get Current Weather
+
+__Endpoint:__ `GET /current`
 __Description:__ Returns the current weather conditions for a given city.
 
-__Parameters:
+__Parameters:__
 
 | Parameter | Type | Required | Description |
 |-----------|------|----------|-------------|
@@ -102,9 +101,13 @@ __Parameters:
 | units | string | No | 'metric' or 'imperial' |
 | apikey | string | Yes | Your API Key |
 
-Example Request:
-GET https://api.sampleweather.com/current?city=London&units=metric&apikey=12345
-Sample Response:
+__Example Request:__
+
+`GET https://api.sampleweather.com/current?city=London&units=metric&apikey=12345`
+
+__Sample Response:__
+
+```
 {
   "city": "London",
   "temperature": 18,
@@ -112,14 +115,27 @@ Sample Response:
   "description": "Partly cloudy",
   "humidity": 65
 }
-4.2. Get 5-Day Forecast
-Endpoint: GET /forecast
-Description: Fetches the 5-day weather forecast for a given city.
-Parameters:
+```
 
-Example Request:
-GET https://api.sampleweather.com/forecast?city=London&units=metric&apikey=12345
-Sample Response:
+### 4.2. Get 5-Day Forecast
+
+__Endpoint:__ `GET /forecast`
+__Description:__ Fetches the 5-day weather forecast for a given city.
+__Parameters:__
+
+| Parameter | Type | Required | Description |
+|-----------|------|----------|-------------|
+| city | string | Yes | Name of the city |
+| units | string | No | 'metric' or 'imperial' |
+| apikey | string | Yes | Your API Key |
+
+__Example Request:__
+
+`GET https://api.sampleweather.com/forecast?city=London&units=metric&apikey=12345`
+
+__Sample Response:__
+
+```
 {
   "city": "London",
   "forecast": [
@@ -131,14 +147,28 @@ Sample Response:
   ],
   "units": "metric"
 }
-4.3. Get Historical Weather
-Endpoint: GET /historical
-Description: Returns past weather data for a specific date and city.
-Parameters:
+```
 
-Example Request:
-GET https://api.sampleweather.com/historical?city=London&date=2023-08-15&apikey=12345
-Sample Response:
+### 4.3. Get Historical Weather
+
+__Endpoint:__ `GET /historical`
+__Description:__ Returns past weather data for a specific date and city.
+__Parameters:__
+
+| Parameter | Type | Required | Description |
+|-----------|------|----------|-------------|
+| city | string | Yes | Name of the city |
+| date | string | Yes | Date in YYYY-DD-MM format |
+| units | string | No | 'metric' or 'imperial' |
+| apikey | string | Yes | Your API Key |
+
+__Example Request:__
+
+`GET https://api.sampleweather.com/historical?city=London&date=2023-08-15&apikey=12345`
+
+__Sample Response:__
+
+```
 {
   "city": "London",
   "date": "2023-08-15",
@@ -147,26 +177,26 @@ Sample Response:
   "description": "Sunny",
   "humidity": 55
 }
-5. Common Errors & Troubleshooting
+```
+# 5. Common Errors & Troubleshooting
+
 Even simple APIs can return errors. Here's what to watch for:
-Invalid API Key → Check if your api-key is correct.
-Missing Parameters → Ensure parameters like city or date are included.
-Incorrect HTTP Method → Only GET requests are supported; using POST or PUT will result in an error.
+* __Invalid API Key__ → Check if your api-key is correct.
+* __Missing Parameters__ → Ensure parameters like city or date are included.
+* __Incorrect HTTP Method__ → Only GET requests are supported; using POST or PUT will result in an error.
 
 Error Codes Table:
 
-6. Tips for Writing Professional API Documentation
-Use clear headings and subheadings for each endpoint.
-Include tables for parameters and error codes.
-Use code blocks for sample requests and responses.
-Keep descriptions concise and beginner-friendly.
-Ensure consistency across all endpoints.
+# 6. Tips for Writing Professional API Documentation
+* Use clear headings and subheadings for each endpoint.
+* Include tables for parameters and error codes.
+* Use code blocks for sample requests and responses.
+* Keep descriptions concise and beginner-friendly.
+* Ensure consistency across all endpoints.
 
-7. Conclusion
+# 7. Conclusion
 This guide demonstrates how to create well-structured API documentation for a Sample Weather API. Properly documented APIs:
-Improve developer adoption
-Reduce support queries
-Showcase your technical writing, SaaS knowledge, and API expertise
 
-For the full documentation, visit my [GitHub Wiki](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/wiki/Sample-Weather-API-Documentation).
-If you found this guide helpful, follow me for more articles on technical writing, software and API documentation.
+* Improve developer adoption
+* Reduce support queries
+* Showcase your technical writing, SaaS knowledge, and API expertise
