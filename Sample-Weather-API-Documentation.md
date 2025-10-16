@@ -1,42 +1,65 @@
 # How to Document a Sample Weather API -Beginner-Friendly Guide
+
 When starting a new project, integrating a powerful API can sometimes feel overwhelming, especially if the documentation is unclear or hard to follow. As someone learning the ropes of technical writing, I have realized how much a clear, organized guide can help developers save time and avoid confusion.
 In this beginner-friendly, step-by-step guide, I'll walk you through how I documented a Sample Weather API. My goal is to share a structured approach that makes APIs easier to understand, while also practicing and improving my own technical writing and API documentation skills.
 
-# Table of Contents
-[1. Introduction](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/wiki/Sample-Weather-API-Documentation#6098)
-[2. Authentication](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/wiki/Sample-Weather-API-Documentation#7bc7)
- ∘ [2.1 Other Authentication Methods](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/wiki/Sample-Weather-API-Documentation#0d8f)
-[3. Making Your First API Call](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/wiki/Sample-Weather-API-Documentation#a959)
-[4. Endpoints](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/wiki/Sample-Weather-API-Documentation#ba2b)
- ∘ [4.1. Get Current Weather](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/wiki/Sample-Weather-API-Documentation#78a8)
- ∘ [4.2. Get 5-Day Forecast](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/wiki/Sample-Weather-API-Documentation#aa6d)
- ∘ [4.3. Get Historical Weather](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/wiki/Sample-Weather-API-Documentation#f04c)
-[5. Common Errors & Troubleshooting](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/wiki/Sample-Weather-API-Documentation#dbc5)
-[6. Tips for Writing Professional API Documentation](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/wiki/Sample-Weather-API-Documentation#4125)
-[7. Conclusion](https://github.com/Suhas-Kadhane/Technical-Writing-Portfolio/wiki/Sample-Weather-API-Documentation#aed7)
+***
+
+# Table of Contents
+
+1. [Authentication](#authentication)
+    - [Other Authentication Methods](#other-authentication-methods)
+2. [Making Your First API Call](#making-your-first-api-call)
+3. [Endpoints](#endpoints)
+    - [1. Get Current Weather](#1-get-current-weather)
+    - [2. Get 5-Day Forecast](#2-get-5-day-forecast)
+    - [3. Get Historical Weather](#3-get-historical-weather)
+4. [Common Errors & Troubleshooting](#common-errors--troubleshooting)
+5. [Tips for Writing Professional API Documentation](#tips-for-writing-professional-api-documentation)
+6. [Conclusion](#conclusion)
+7. [Author & Last Updated](#author--last-updated)
+
+
+***
 
 ## 1. Introduction
+
 Are you a developer, product manager, or aspiring technical writer looking to understand how to document APIs clearly and professionally? In this article, I break down a Sample Weather API step by step, showing best practices in API documentation, technical writing, and SaaS knowledge sharing. Whether you're creating docs for your team or building a portfolio to showcase your skills, this guide will help you craft user-friendly, recruiter-ready documentation.
+
 Clear and structured API documentation is essential for developers to understand and integrate with any software service. In this article, I demonstrate how to document a Sample Weather API, showcasing technical writing best practices, including headings, tables, code blocks, and clear explanations. This guide is beginner-friendly and illustrates how SaaS documentation can improve adoption and reduce support overhead.
-2. Authentication
+
+## 2. Authentication
 All API requests require an API key to ensure secure access. Include the API key as a query parameter:
-?apikey=YOUR_API_KEY
-Example Request:
-https://api.sampleweather.com/current?city=London&units=metric&apikey=12345
-2.1. Other Authentication Methods:
+
+`?apikey=YOUR_API_KEY`
+
+__Example Request:__
+
+`https://api.sampleweather.com/current?city=London&units=metric&apikey=12345`
+
+## Other Authentication Methods:
+
 While this API uses a simple key, other APIs often use different standards. Examples include:
-OAuth 2.0: Secure token-based authentication, common in apps that require user logins.
-Bearer Tokens: Tokens included in request headers to validate the caller.
+
+* __OAuth 2.0:__ Secure token-based authentication, common in apps that require user logins.
+* __Bearer Tokens:__ Tokens included in request headers to validate the caller.
 
 Always check the API's documentation to confirm which method is supported.
-3. Making Your First API Call
+
+## 3. Making Your First API Call
+
 You can use either:
-cURL (command line): Great for quick testing.
-Postman: Beginner-friendly tool for experimenting with APIs.
+
+* __cURL (command line):__ Great for quick testing.
+* __Postman:__ Beginner-friendly tool for experimenting with APIs.
 
 Here's an example of using cURL to request the weather in London:
-curl 'https://api.sampleweather.com/current?city=London&units=metric&apikey=12345'
+
+`curl 'https://api.sampleweather.com/current?city=London&units=metric&apikey=12345'`
+
 Sample Response JSON:
+
+```
 {
   "location": {
     "name": "London",
@@ -61,12 +84,23 @@ Sample Response JSON:
     "uv_index": 5
   }
 }
-4. Endpoints
+
+```
+
+## 4. Endpoints
 The Sample Weather API provides three key endpoints: Current Weather, 5-Day Forecast, and Historical Weather.
+
 4.1. Get Current Weather
-Endpoint: GET /current
-Description: Returns the current weather conditions for a given city.
-Parameters:
+__Endpoint:_ `GET /current`
+__Description:__ Returns the current weather conditions for a given city.
+
+__Parameters:
+
+| Parameter | Type | Required | Description |
+|-----------|------|----------|-------------|
+| city | string | Yes | Name of the city |
+| units | string | No | 'metric' or 'imperial' |
+| apikey | string | Yes | Your API Key |
 
 Example Request:
 GET https://api.sampleweather.com/current?city=London&units=metric&apikey=12345
