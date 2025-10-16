@@ -54,7 +54,7 @@ Always check the API's documentation to confirm which method is supported.
 
 ***
 
-<a name="making your first api call"></a>
+<a name="making-your-first-api-call"></a>
 ## 3. Making Your First API Call
 
 You can use either:
@@ -100,10 +100,11 @@ Sample Response JSON:
 
 <a name="endpoints"></a>
 ## 4. Endpoints
+
 The Sample Weather API provides three key endpoints: Current Weather, 5-Day Forecast, and Historical Weather.
 
 
-<a name="get current weather"></a>
+<a name="get-current-weather"></a>
 ### 4.1. Get Current Weather
 
 __Endpoint:__ `GET /current`
@@ -133,7 +134,7 @@ __Sample Response:__
 }
 ```
 
-<a name="get 5-day forecast"></a>
+<a name="get-5-day-forecast"></a>
 ### 4.2. Get 5-Day Forecast
 
 __Endpoint:__ `GET /forecast`
@@ -166,7 +167,7 @@ __Sample Response:__
 }
 ```
 
-<a name="get historical weather"></a>
+<a name="get-historical-weather"></a>
 ### 4.3. Get Historical Weather
 
 __Endpoint:__ `GET /historical`
@@ -199,7 +200,7 @@ __Sample Response:__
 
 ***
 
-<a name="common errors & troubleshooting"></a>
+<a name="common-errors--troubleshooting"></a>
 # 5. Common Errors & Troubleshooting
 
 Even simple APIs can return errors. Here's what to watch for:
@@ -219,7 +220,7 @@ Error Codes Table:
 
 ***
 
-<a name="tips for writing professional api documentation"></a>
+<a name="tips-for-writing-professional-api-documentation"></a>
 # 6. Tips for Writing Professional API Documentation
 
 * Use clear headings and subheadings for each endpoint.
