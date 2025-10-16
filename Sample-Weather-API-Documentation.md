@@ -4,7 +4,8 @@ When starting a new project, integrating a powerful API can sometimes feel overw
 
 In this beginner-friendly, step-by-step guide, I'll walk you through how I documented a Sample Weather API. My goal is to share a structured approach that makes APIs easier to understand, while also practicing and improving my own technical writing and API documentation skills.
 
-![Sample Weather API](https://github.com/user-attachments/assets/b533ec3a-e61f-48f1-b3d2-4d51218d24b4)
+<img align="center" width="650" src="https://github.com/user-attachments/assets/b533ec3a-e61f-48f1-b3d2-4d51218d24b4">
+
 
 ***
 
