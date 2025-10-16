@@ -104,7 +104,7 @@ Sample Response JSON:
 The Sample Weather API provides three key endpoints: Current Weather, 5-Day Forecast, and Historical Weather.
 
 
-<a name="get-current-weather"></a>
+<a name="1-get-current-weather"></a>
 ### 4.1. Get Current Weather
 
 __Endpoint:__ `GET /current`
@@ -134,7 +134,7 @@ __Sample Response:__
 }
 ```
 
-<a name="get-5-day-forecast"></a>
+<a name="2-get-5-day-forecast"></a>
 ### 4.2. Get 5-Day Forecast
 
 __Endpoint:__ `GET /forecast`
@@ -167,7 +167,7 @@ __Sample Response:__
 }
 ```
 
-<a name="get-historical-weather"></a>
+<a name="3-get-historical-weather"></a>
 ### 4.3. Get Historical Weather
 
 __Endpoint:__ `GET /historical`
