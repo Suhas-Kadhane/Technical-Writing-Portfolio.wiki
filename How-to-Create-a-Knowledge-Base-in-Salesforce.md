@@ -111,7 +111,8 @@ A Knowledge Base is only useful if people can find what they need quickly. A few
 
 ## Measuring and Improving Over Time
 
-Once live, monitor how your Knowledge Base performs.  
+Once live, monitor how your Knowledge Base performs. 
+
 Track metrics such as:
 
 - Article views  
@@ -133,10 +134,9 @@ Use these insights to identify gaps, retire outdated articles, and prioritize ne
 
 ## Wrapping Up
 
-Creating a Knowledge Base in Salesforce isn’t just about storing information — it’s about empowering your team to work smarter.  
+Creating a Knowledge Base in Salesforce isn’t just about storing information — it’s about empowering your team to work smarter.
 
-Start small, keep it structured, and build it iteratively.  
-Over time, your Knowledge Base will become one of the most valuable assets your organization has.
+Start small, keep it structured, and build it iteratively. Over time, your Knowledge Base will become one of the most valuable assets your organization has.
 
 ---
 
@@ -146,5 +146,3 @@ If you’d like to explore more, here are a few official Salesforce links worth 
 
 - [Salesforce Knowledge Basics (Trailhead)](https://trailhead.salesforce.com/content/learn/modules/knowledge_search_basics)
 - [Set Up Salesforce Knowledge (Salesforce Help)](https://help.salesforce.com/s/articleView?id=service.knowledge_whatis.htm&type=5)
-
-
