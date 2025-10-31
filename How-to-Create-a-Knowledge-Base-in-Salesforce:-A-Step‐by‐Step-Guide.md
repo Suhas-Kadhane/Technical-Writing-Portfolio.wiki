@@ -1,5 +1,3 @@
-# How to Create a Knowledge Base in Salesforce: A Step-by-Step Guide
-
 <p align="center">
   <img src="https://github.com/user-attachments/assets/7df62746-7c22-43cc-bac3-230dc8755193" alt="Description" width="650">
 <br>
