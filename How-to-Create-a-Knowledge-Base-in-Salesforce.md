@@ -1,16 +1,14 @@
+## Creating a Knowledge Base in Salesforce: A Step-by-Step Guide
+
+We’ve all been there - a teammate pings you for an answer you’ve already shared five times this week, or customers raise support tickets for issues that already have a known fix. That’s the moment you realize: your organization needs a Knowledge Base.
+
+And if your company uses Salesforce, you already have one of the most powerful tools to build it - **Salesforce Knowledge**. This guide walks you through how to set it up, what to keep in mind, and how to make it genuinely useful for your teams and customers.
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/7df62746-7c22-43cc-bac3-230dc8755193" alt="Description" width="650">
 <br>
 <sub><i>Image Source: <a href="https://www.mytutorialrack.com/salesforce-knowledge/">mytutorialrack.com</a></i></sub>
 </p>
-
-We’ve all been there - a teammate pings you for an answer you’ve already shared five times this week, or customers raise support tickets for issues that already have a known fix.
-
-That’s the moment you realize: your organization needs a Knowledge Base.
-
-And if your company uses Salesforce, you already have one of the most powerful tools to build it - **Salesforce Knowledge**.
-
-This guide walks you through how to set it up, what to keep in mind, and how to make it genuinely useful for your teams and customers.
 
 ---
 
